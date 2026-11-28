@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-28T18:06:02.469981+00:00",
+  "gerado_em": "2026-11-28T21:39:59.377365+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 13,
@@ -49,9 +49,9 @@
         "sqft_pct": 0.0
       },
       "decisoes": {
-        "LANCE": 23,
+        "LANCE": 21,
         "REVISAR": 3,
-        "PASSA": 27
+        "PASSA": 29
       },
       "quality_score": 84,
       "status": "verde",
@@ -437,7 +437,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-28 18:06:01",
+      "ran_at": "2026-11-28 21:39:58",
       "log": ""
     },
     {
@@ -445,7 +445,7 @@
       "status": "success",
       "items": 569,
       "errors": 0,
-      "ran_at": "2026-11-28 18:06:00",
+      "ran_at": "2026-11-28 21:39:58",
       "log": ""
     },
     {
@@ -453,15 +453,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-28 17:51:47",
+      "ran_at": "2026-11-28 21:25:45",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 4,
+      "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-28 17:33:53",
+      "ran_at": "2026-11-28 21:07:37",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-11-28 17:33:52",
+      "ran_at": "2026-11-28 21:07:36",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,15 +477,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-28 17:28:37",
+      "ran_at": "2026-11-28 21:02:21",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 369,
+      "items": 376,
       "errors": 0,
-      "ran_at": "2026-11-28 17:16:25",
+      "ran_at": "2026-11-28 20:50:09",
       "log": ""
     },
     {
@@ -493,16 +493,16 @@
       "status": "success",
       "items": 55,
       "errors": 0,
-      "ran_at": "2026-11-28 17:15:07",
+      "ran_at": "2026-11-28 20:49:00",
       "log": ""
     },
     {
       "worker": "property_appraiser",
       "status": "degraded",
-      "items": 20,
-      "errors": 57,
-      "ran_at": "2026-11-27 19:48:36",
-      "log": "DEGRADED: so 20/569 (4%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "items": 52,
+      "errors": 157,
+      "ran_at": "2026-11-28 18:41:32",
+      "log": "DEGRADED: so 52/569 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -514,12 +514,12 @@
     {
       "severidade": "ALTA",
       "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (20 items, 57 erros) — DEGRADED: so 20/569 (4%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "msg": "Worker property_appraiser com status degraded (52 items, 157 erros) — DEGRADED: so 52/569 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     },
     {
       "severidade": "ALTA",
       "categoria": "enrichment",
-      "msg": "PA Playwright SPA processou so 4 lots/run — patterns nao casam pra maioria dos condados"
+      "msg": "PA Playwright SPA processou so 0 lots/run — patterns nao casam pra maioria dos condados"
     },
     {
       "severidade": "ALTA",
