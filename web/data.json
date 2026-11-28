@@ -1,10 +1,10 @@
 {
-  "gerado_em": "27/Nov/2026 22:45",
+  "gerado_em": "28/Nov/2026 18:06",
   "resumo": {
     "total_condados": 19,
     "total_sales": 55,
     "total_lots": 500,
-    "lances": 141,
+    "lances": 142,
     "estados": [
       "FL"
     ]
@@ -2369,6 +2369,28 @@
       "decisao": "LANCE",
       "max_bid": 98056.4,
       "profit": 156154.35,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
+      "id": 127373,
+      "condado": "BREVARD",
+      "estado": "FL",
+      "sale_date": "2026-12-10",
+      "parcel_id": "2834443",
+      "address": "636 WISTERIA DR MELBOURNE FL 3",
+      "city": "PALM BAY",
+      "zip": "32905",
+      "min_bid": 23170.6,
+      "assessed_value": 146600.0,
+      "just_value": 146600.0,
+      "building_sqft": null,
+      "year_built": 1956,
+      "score": 90.0,
+      "roi": 0.959,
+      "decisao": "LANCE",
+      "max_bid": 24249.2,
+      "profit": 61000.6,
       "fema_zone": null,
       "fema_risk": null
     },
@@ -11039,28 +11061,6 @@
       "decisao": "PASSA",
       "max_bid": 0.0,
       "profit": -28673.17,
-      "fema_zone": null,
-      "fema_risk": null
-    },
-    {
-      "id": 127373,
-      "condado": "BREVARD",
-      "estado": "FL",
-      "sale_date": "2026-12-10",
-      "parcel_id": "2834443",
-      "address": "767 BIANCA DR",
-      "city": "PALM BAY",
-      "zip": "32905",
-      "min_bid": 23170.6,
-      "assessed_value": 41450.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.376,
-      "decisao": "PASSA",
-      "max_bid": 0.0,
-      "profit": -21226.7,
       "fema_zone": null,
       "fema_risk": null
     },
