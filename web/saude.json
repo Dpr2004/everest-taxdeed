@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T18:08:55.162935+00:00",
+  "gerado_em": "2026-11-29T22:04:33.176227+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 13,
@@ -437,7 +437,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 18:08:54",
+      "ran_at": "2026-11-29 22:04:32",
       "log": ""
     },
     {
@@ -445,7 +445,7 @@
       "status": "success",
       "items": 569,
       "errors": 0,
-      "ran_at": "2026-11-29 18:08:53",
+      "ran_at": "2026-11-29 22:04:31",
       "log": ""
     },
     {
@@ -453,7 +453,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 17:54:40",
+      "ran_at": "2026-11-29 21:50:18",
       "log": ""
     },
     {
@@ -461,7 +461,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 17:34:56",
+      "ran_at": "2026-11-29 21:30:19",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-11-29 17:34:56",
+      "ran_at": "2026-11-29 21:30:19",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,15 +477,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 17:29:40",
+      "ran_at": "2026-11-29 21:25:04",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 374,
+      "items": 376,
       "errors": 0,
-      "ran_at": "2026-11-29 17:17:28",
+      "ran_at": "2026-11-29 21:12:51",
       "log": ""
     },
     {
@@ -493,16 +493,16 @@
       "status": "success",
       "items": 55,
       "errors": 0,
-      "ran_at": "2026-11-29 17:16:11",
+      "ran_at": "2026-11-29 21:11:55",
       "log": ""
     },
     {
       "worker": "property_appraiser",
       "status": "degraded",
-      "items": 52,
-      "errors": 157,
-      "ran_at": "2026-11-28 18:41:32",
-      "log": "DEGRADED: so 52/569 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "items": 56,
+      "errors": 164,
+      "ran_at": "2026-11-29 19:00:54",
+      "log": "DEGRADED: so 56/569 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -514,7 +514,7 @@
     {
       "severidade": "ALTA",
       "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (52 items, 157 erros) — DEGRADED: so 52/569 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "msg": "Worker property_appraiser com status degraded (56 items, 164 erros) — DEGRADED: so 56/569 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     },
     {
       "severidade": "ALTA",
