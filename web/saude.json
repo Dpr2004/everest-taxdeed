@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T22:04:33.176227+00:00",
+  "gerado_em": "2026-11-30T22:35:23.009399+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 13,
@@ -7,9 +7,9 @@
     "condados_vermelhos": 3,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 569,
+    "total_lots_validos": 608,
     "lots_com_verdict_lotes": 67,
-    "problemas_criticos": 7,
+    "problemas_criticos": 5,
     "saude_geral_pct": 81
   },
   "condados": [
@@ -51,7 +51,7 @@
       "decisoes": {
         "LANCE": 21,
         "REVISAR": 3,
-        "PASSA": 29
+        "PASSA": 12
       },
       "quality_score": 84,
       "status": "verde",
@@ -154,7 +154,8 @@
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 63
+        "PASSA": 62,
+        "REVISAR": 1
       },
       "quality_score": 94,
       "status": "verde",
@@ -175,9 +176,9 @@
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 46,
+        "LANCE": 47,
         "REVISAR": 17,
-        "PASSA": 16
+        "PASSA": 12
       },
       "quality_score": 98,
       "status": "verde",
@@ -191,21 +192,21 @@
       "sales_futuras": 4,
       "proxima_sale": "2026-12-01",
       "ultima_sale": "2027-01-12",
-      "lots_validos": 43,
+      "lots_validos": 45,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 2.3,
+        "value_pct": 2.2,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 5,
         "REVISAR": 2,
-        "PASSA": 36
+        "PASSA": 37
       },
       "quality_score": 85,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 42/43 — Regrid/PA falhou"
+        "assessed/just_value missing em 44/45 — Regrid/PA falhou"
       ]
     },
     {
@@ -216,21 +217,21 @@
       "sales_futuras": 6,
       "proxima_sale": "2026-12-01",
       "ultima_sale": "2027-01-26",
-      "lots_validos": 91,
+      "lots_validos": 97,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 14.3,
+        "value_pct": 22.7,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 15,
-        "REVISAR": 12,
-        "PASSA": 64
+        "LANCE": 17,
+        "REVISAR": 13,
+        "PASSA": 65
       },
-      "quality_score": 87,
+      "quality_score": 88,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 78/91 — Regrid/PA falhou"
+        "assessed/just_value missing em 75/97 — Regrid/PA falhou"
       ]
     },
     {
@@ -267,7 +268,7 @@
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 30
+        "PASSA": 27
       },
       "quality_score": 100,
       "status": "verde",
@@ -281,16 +282,16 @@
       "sales_futuras": 3,
       "proxima_sale": "2026-12-03",
       "ultima_sale": "2027-01-07",
-      "lots_validos": 58,
+      "lots_validos": 59,
       "cobertura": {
-        "address_pct": 75.9,
-        "value_pct": 75.9,
+        "address_pct": 74.6,
+        "value_pct": 74.6,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 35,
         "REVISAR": 7,
-        "PASSA": 16
+        "PASSA": 15
       },
       "quality_score": 91,
       "status": "verde",
@@ -333,8 +334,7 @@
       },
       "decisoes": {
         "LANCE": 6,
-        "REVISAR": 1,
-        "PASSA": 4
+        "REVISAR": 1
       },
       "quality_score": 98,
       "status": "verde",
@@ -348,21 +348,21 @@
       "sales_futuras": 3,
       "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-18",
-      "lots_validos": 29,
+      "lots_validos": 39,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 37.9,
+        "value_pct": 28.2,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 8,
+        "LANCE": 9,
         "REVISAR": 6,
-        "PASSA": 15
+        "PASSA": 22
       },
-      "quality_score": 90,
+      "quality_score": 89,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 18/29 — Regrid/PA falhou"
+        "assessed/just_value missing em 28/39 — Regrid/PA falhou"
       ]
     },
     {
@@ -370,22 +370,22 @@
       "nome": "Putnam County",
       "state": "FL",
       "url_sales": "https://putnam.realtaxdeed.com/",
-      "sales_futuras": 2,
+      "sales_futuras": 4,
       "proxima_sale": "2026-12-02",
-      "ultima_sale": "2026-12-16",
-      "lots_validos": 20,
+      "ultima_sale": "2027-01-27",
+      "lots_validos": 40,
       "cobertura": {
         "address_pct": 100.0,
         "value_pct": 0.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 20
+        "PASSA": 40
       },
       "quality_score": 85,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 20/20 — Regrid/PA falhou"
+        "assessed/just_value missing em 40/40 — Regrid/PA falhou"
       ]
     },
     {
@@ -424,7 +424,7 @@
       "decisoes": {
         "LANCE": 4,
         "REVISAR": 1,
-        "PASSA": 6
+        "PASSA": 1
       },
       "quality_score": 100,
       "status": "verde",
@@ -437,15 +437,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 22:04:32",
+      "ran_at": "2026-11-30 22:35:22",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 569,
+      "items": 608,
       "errors": 0,
-      "ran_at": "2026-11-29 22:04:31",
+      "ran_at": "2026-11-30 22:35:21",
       "log": ""
     },
     {
@@ -453,15 +453,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 21:50:18",
+      "ran_at": "2026-11-30 22:21:08",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 0,
+      "items": 11,
       "errors": 0,
-      "ran_at": "2026-11-29 21:30:19",
+      "ran_at": "2026-11-30 22:01:37",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-11-29 21:30:19",
+      "ran_at": "2026-11-30 22:01:36",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,32 +477,24 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-11-29 21:25:04",
+      "ran_at": "2026-11-30 21:58:36",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 376,
+      "items": 492,
       "errors": 0,
-      "ran_at": "2026-11-29 21:12:51",
+      "ran_at": "2026-11-30 21:46:23",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 55,
+      "items": 108,
       "errors": 0,
-      "ran_at": "2026-11-29 21:11:55",
+      "ran_at": "2026-11-30 21:46:02",
       "log": ""
-    },
-    {
-      "worker": "property_appraiser",
-      "status": "degraded",
-      "items": 56,
-      "errors": 164,
-      "ran_at": "2026-11-29 19:00:54",
-      "log": "DEGRADED: so 56/569 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -510,16 +502,6 @@
       "severidade": "ALTA",
       "categoria": "worker",
       "msg": "Worker regrid_enricher com status degraded (0 items, 1 erros) — DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Invest"
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (56 items, 164 erros) — DEGRADED: so 56/569 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "enrichment",
-      "msg": "PA Playwright SPA processou so 0 lots/run — patterns nao casam pra maioria dos condados"
     },
     {
       "severidade": "ALTA",
@@ -548,32 +530,32 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LAKE",
-      "msg": "LAKE: assessed/just_value missing em 42/43 — Regrid/PA falhou"
+      "msg": "LAKE: assessed/just_value missing em 44/45 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 78/91 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 75/97 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "POLK",
-      "msg": "POLK: assessed/just_value missing em 18/29 — Regrid/PA falhou"
+      "msg": "POLK: assessed/just_value missing em 28/39 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "PUTNAM",
-      "msg": "PUTNAM: assessed/just_value missing em 20/20 — Regrid/PA falhou"
+      "msg": "PUTNAM: assessed/just_value missing em 40/40 — Regrid/PA falhou"
     }
   ],
   "fila_status": {
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-11-29"
+    "gerado_em": "2026-11-30"
   },
   "analises_lotes": [
     {
