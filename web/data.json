@@ -1,5 +1,5 @@
 {
-  "gerado_em": "04/Dec/2026 18:29",
+  "gerado_em": "04/Dec/2026 22:18",
   "resumo": {
     "total_condados": 19,
     "total_sales": 52,
@@ -9531,6 +9531,28 @@
       "fema_risk": null
     },
     {
+      "id": 156291,
+      "condado": "ORANGE",
+      "estado": "FL",
+      "sale_date": "2027-01-07",
+      "parcel_id": "312427700700133",
+      "address": null,
+      "city": null,
+      "zip": null,
+      "min_bid": 8280.81,
+      "assessed_value": null,
+      "just_value": null,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 0.0,
+      "roi": -0.3134,
+      "decisao": "PASSA",
+      "max_bid": 0.0,
+      "profit": -12848.44,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
       "id": 133071,
       "condado": "HIGHLANDS",
       "estado": "FL",
@@ -11379,6 +11401,28 @@
       "fema_risk": null
     },
     {
+      "id": 156391,
+      "condado": "VOLUSIA",
+      "estado": "FL",
+      "sale_date": "2027-01-19",
+      "parcel_id": "701829001010",
+      "address": "1608 LADY FERN TR",
+      "city": "DELAND",
+      "zip": "32720",
+      "min_bid": 268818.14,
+      "assessed_value": 285946.0,
+      "just_value": null,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 0.0,
+      "roi": -0.2374,
+      "decisao": "PASSA",
+      "max_bid": 109528.95,
+      "profit": -75678.37,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
       "id": 155626,
       "condado": "BREVARD",
       "estado": "FL",
@@ -11685,50 +11729,6 @@
       "profit": -212139.04,
       "fema_zone": null,
       "fema_risk": null
-    },
-    {
-      "id": 133106,
-      "condado": "BREVARD",
-      "estado": "FL",
-      "sale_date": "2027-01-27",
-      "parcel_id": "2431355",
-      "address": "2510 PALM LAKE DR",
-      "city": "MERRITT ISLAND",
-      "zip": "32952",
-      "min_bid": 338873.3,
-      "assessed_value": 251450.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.4469,
-      "decisao": "PASSA",
-      "max_bid": 88417.4,
-      "profit": -172709.4,
-      "fema_zone": null,
-      "fema_risk": null
-    },
-    {
-      "id": 121744,
-      "condado": "VOLUSIA",
-      "estado": "FL",
-      "sale_date": "2026-12-08",
-      "parcel_id": "811302020130",
-      "address": "2017 COURTLAND BLVD",
-      "city": "DELTONA",
-      "zip": "32738",
-      "min_bid": 341006.36,
-      "assessed_value": 413732.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.12,
-      "decisao": "PASSA",
-      "max_bid": 187733.98,
-      "profit": -47937.94,
-      "fema_zone": null,
-      "fema_risk": null
     }
   ],
   "condados": [
@@ -11938,7 +11938,7 @@
       "horario_et": "10:00",
       "cadencia_texto": "A verificar no site do clerk",
       "total_sales": 3,
-      "total_lots": 309
+      "total_lots": 310
     },
     {
       "codigo": "OSCEOLA",
@@ -12034,7 +12034,7 @@
       "horario_et": "Verificar",
       "cadencia_texto": "A verificar no site do clerk",
       "total_sales": 9,
-      "total_lots": 232
+      "total_lots": 234
     }
   ]
 }
