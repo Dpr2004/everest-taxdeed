@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T22:18:15.863056+00:00",
+  "gerado_em": "2026-12-05T18:31:40.546163+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 13,
@@ -7,9 +7,9 @@
     "condados_vermelhos": 3,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 536,
+    "total_lots_validos": 541,
     "lots_com_verdict_lotes": 67,
-    "problemas_criticos": 7,
+    "problemas_criticos": 6,
     "saude_geral_pct": 81
   },
   "condados": [
@@ -49,9 +49,9 @@
         "sqft_pct": 0.0
       },
       "decisoes": {
-        "LANCE": 21,
-        "REVISAR": 3,
-        "PASSA": 42
+        "LANCE": 26,
+        "PASSA": 38,
+        "REVISAR": 1
       },
       "quality_score": 84,
       "status": "verde",
@@ -336,7 +336,7 @@
       },
       "decisoes": {
         "LANCE": 5,
-        "PASSA": 13
+        "PASSA": 11
       },
       "quality_score": 98,
       "status": "verde",
@@ -412,21 +412,21 @@
       "nome": "Volusia County",
       "state": "FL",
       "url_sales": "https://volusia.realforeclose.com/",
-      "sales_futuras": 9,
-      "proxima_sale": "2026-12-04",
+      "sales_futuras": 8,
+      "proxima_sale": "2026-12-08",
       "ultima_sale": "2027-01-26",
-      "lots_validos": 32,
+      "lots_validos": 37,
       "cobertura": {
-        "address_pct": 96.9,
-        "value_pct": 96.9,
+        "address_pct": 97.3,
+        "value_pct": 97.3,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 5,
+        "LANCE": 6,
         "REVISAR": 1,
-        "PASSA": 16
+        "PASSA": 18
       },
-      "quality_score": 98,
+      "quality_score": 99,
       "status": "verde",
       "issues": []
     }
@@ -437,15 +437,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-04 22:18:15",
+      "ran_at": "2026-12-05 18:31:39",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 536,
+      "items": 541,
       "errors": 0,
-      "ran_at": "2026-12-04 22:18:14",
+      "ran_at": "2026-12-05 18:31:38",
       "log": ""
     },
     {
@@ -453,15 +453,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-04 22:04:01",
+      "ran_at": "2026-12-05 18:17:26",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 0,
+      "items": 6,
       "errors": 0,
-      "ran_at": "2026-12-04 21:43:20",
+      "ran_at": "2026-12-05 17:54:41",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-04 21:43:19",
+      "ran_at": "2026-12-05 17:54:41",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,23 +477,23 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-04 21:38:05",
+      "ran_at": "2026-12-05 17:49:26",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 409,
+      "items": 369,
       "errors": 0,
-      "ran_at": "2026-12-04 21:25:52",
+      "ran_at": "2026-12-05 17:37:14",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 87,
+      "items": 57,
       "errors": 0,
-      "ran_at": "2026-12-04 21:24:59",
+      "ran_at": "2026-12-05 17:35:54",
       "log": ""
     },
     {
@@ -515,11 +515,6 @@
       "severidade": "ALTA",
       "categoria": "worker",
       "msg": "Worker property_appraiser com status degraded (46 items, 156 erros) — DEGRADED: so 46/533 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "enrichment",
-      "msg": "PA Playwright SPA processou so 0 lots/run — patterns nao casam pra maioria dos condados"
     },
     {
       "severidade": "ALTA",
@@ -579,7 +574,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-04"
+    "gerado_em": "2026-12-05"
   },
   "analises_lotes": [
     {
