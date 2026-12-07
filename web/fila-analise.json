@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-06",
+  "gerado_em": "2026-12-07",
   "total_candidatos": 30,
   "total_leiloes": 21,
   "ratio_minimo": 4.0,
@@ -135,22 +135,6 @@
       "status": "pending"
     },
     {
-      "parcel": "2317337",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "337 RONALD ST",
-      "city": "COCOA",
-      "bid": 2977.07,
-      "just_value": 55690.0,
-      "ratio": 18.71,
-      "sale_date": "2026-12-10",
-      "flood_zone": "",
-      "workers_score": 66.5,
-      "workers_decision": "REVISAR",
-      "ranking_score": 18.71,
-      "status": "pending"
-    },
-    {
       "parcel": "0513580206",
       "county": "Hillsborough",
       "state": "FL",
@@ -215,22 +199,6 @@
       "status": "pending"
     },
     {
-      "parcel": "2729714",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "636 WISTERIA DR",
-      "city": "MELBOURNE",
-      "bid": 10644.22,
-      "just_value": 146600.0,
-      "ratio": 13.77,
-      "sale_date": "2026-12-10",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 13.77,
-      "status": "pending"
-    },
-    {
       "parcel": "2054240000",
       "county": "Hillsborough",
       "state": "FL",
@@ -276,6 +244,22 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 13.55,
+      "status": "pending"
+    },
+    {
+      "parcel": "2317337",
+      "county": "Brevard",
+      "state": "FL",
+      "address": "337 RONALD ST",
+      "city": "COCOA",
+      "bid": 4126.87,
+      "just_value": 55690.0,
+      "ratio": 13.49,
+      "sale_date": "2026-12-10",
+      "flood_zone": "",
+      "workers_score": 58.0,
+      "workers_decision": "REVISAR",
+      "ranking_score": 13.49,
       "status": "pending"
     },
     {
@@ -359,35 +343,19 @@
       "status": "pending"
     },
     {
-      "parcel": "2209090",
+      "parcel": "2729714",
       "county": "Brevard",
       "state": "FL",
-      "address": "2511 COUNTRY CLUB DR B118",
-      "city": "TITUSVILLE",
-      "bid": 6785.78,
-      "just_value": 81560.0,
-      "ratio": 12.02,
-      "sale_date": "2026-12-10",
-      "flood_zone": "",
-      "workers_score": 83.9,
-      "workers_decision": "LANCE",
-      "ranking_score": 12.02,
-      "status": "pending"
-    },
-    {
-      "parcel": "2708655",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "3210 N HARBOR CITY BLVD 205",
+      "address": "636 WISTERIA DR",
       "city": "MELBOURNE",
-      "bid": 9186.0,
-      "just_value": 101980.0,
-      "ratio": 11.1,
+      "bid": 13297.25,
+      "just_value": 146600.0,
+      "ratio": 11.02,
       "sale_date": "2026-12-10",
       "flood_zone": "",
       "workers_score": 90.0,
       "workers_decision": "LANCE",
-      "ranking_score": 11.1,
+      "ranking_score": 11.02,
       "status": "pending"
     },
     {
@@ -439,6 +407,38 @@
       "status": "pending"
     },
     {
+      "parcel": "2209090",
+      "county": "Brevard",
+      "state": "FL",
+      "address": "2511 COUNTRY CLUB DR B118",
+      "city": "TITUSVILLE",
+      "bid": 8253.16,
+      "just_value": 81560.0,
+      "ratio": 9.88,
+      "sale_date": "2026-12-10",
+      "flood_zone": "",
+      "workers_score": 82.9,
+      "workers_decision": "LANCE",
+      "ranking_score": 9.88,
+      "status": "pending"
+    },
+    {
+      "parcel": "2708655",
+      "county": "Brevard",
+      "state": "FL",
+      "address": "3210 N HARBOR CITY BLVD 205",
+      "city": "MELBOURNE",
+      "bid": 11027.23,
+      "just_value": 101980.0,
+      "ratio": 9.25,
+      "sale_date": "2026-12-10",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 9.25,
+      "status": "pending"
+    },
+    {
       "parcel": "2426129",
       "county": "Brevard",
       "state": "FL",
@@ -471,19 +471,19 @@
       "status": "pending"
     },
     {
-      "parcel": "2111705",
+      "parcel": "2424555",
       "county": "Brevard",
       "state": "FL",
-      "address": "0 UNKNOWN",
-      "city": "",
-      "bid": 1640.52,
-      "just_value": 13600.0,
-      "ratio": 8.29,
+      "address": "1233 JACKSON ST",
+      "city": "COCOA",
+      "bid": 6174.8,
+      "just_value": 49650.0,
+      "ratio": 8.04,
       "sale_date": "2026-12-10",
       "flood_zone": "",
-      "workers_score": 0.0,
+      "workers_score": 17.5,
       "workers_decision": "REVISAR",
-      "ranking_score": 8.29,
+      "ranking_score": 8.04,
       "status": "pending"
     }
   ]
