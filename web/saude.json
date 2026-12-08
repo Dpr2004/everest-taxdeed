@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T03:44:11.332043+00:00",
+  "gerado_em": "2026-12-08T21:51:56.402478+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 13,
@@ -7,9 +7,9 @@
     "condados_vermelhos": 3,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 546,
+    "total_lots_validos": 553,
     "lots_com_verdict_lotes": 67,
-    "problemas_criticos": 6,
+    "problemas_criticos": 7,
     "saude_geral_pct": 81
   },
   "condados": [
@@ -42,16 +42,16 @@
       "sales_futuras": 9,
       "proxima_sale": "2026-12-10",
       "ultima_sale": "2027-02-24",
-      "lots_validos": 83,
+      "lots_validos": 89,
       "cobertura": {
-        "address_pct": 98.8,
-        "value_pct": 98.8,
+        "address_pct": 97.8,
+        "value_pct": 97.8,
         "sqft_pct": 0.0
       },
       "decisoes": {
-        "LANCE": 24,
-        "REVISAR": 4,
-        "PASSA": 39
+        "LANCE": 23,
+        "REVISAR": 5,
+        "PASSA": 41
       },
       "quality_score": 84,
       "status": "verde",
@@ -83,9 +83,9 @@
       "nome": "Duval County (Jacksonville)",
       "state": "FL",
       "url_sales": "https://duval.realtaxdeed.com/",
-      "sales_futuras": 1,
+      "sales_futuras": 2,
       "proxima_sale": "2027-01-13",
-      "ultima_sale": "2027-01-13",
+      "ultima_sale": "2027-02-10",
       "lots_validos": 0,
       "cobertura": {
         "address_pct": 0,
@@ -96,7 +96,7 @@
       "quality_score": 0,
       "status": "vermelho",
       "issues": [
-        "AUTH_FAIL provavel — 1 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em duval.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
+        "AUTH_FAIL provavel — 2 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em duval.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
       ]
     },
     {
@@ -325,7 +325,7 @@
       "nome": "Pasco County",
       "state": "FL",
       "url_sales": "https://pasco.realforeclose.com/",
-      "sales_futuras": 10,
+      "sales_futuras": 11,
       "proxima_sale": "2026-12-08",
       "ultima_sale": "2027-02-16",
       "lots_validos": 31,
@@ -336,7 +336,7 @@
       },
       "decisoes": {
         "LANCE": 5,
-        "PASSA": 10
+        "PASSA": 8
       },
       "quality_score": 98,
       "status": "verde",
@@ -350,14 +350,14 @@
       "sales_futuras": 3,
       "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-18",
-      "lots_validos": 39,
+      "lots_validos": 40,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 53.8,
+        "value_pct": 55.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 13,
+        "LANCE": 14,
         "REVISAR": 5,
         "PASSA": 21
       },
@@ -424,7 +424,7 @@
       "decisoes": {
         "LANCE": 6,
         "REVISAR": 1,
-        "PASSA": 17
+        "PASSA": 16
       },
       "quality_score": 99,
       "status": "verde",
@@ -437,15 +437,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-08 03:44:10",
+      "ran_at": "2026-12-08 21:51:55",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 546,
+      "items": 553,
       "errors": 0,
-      "ran_at": "2026-12-08 03:44:10",
+      "ran_at": "2026-12-08 21:51:53",
       "log": ""
     },
     {
@@ -453,15 +453,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-08 03:29:57",
+      "ran_at": "2026-12-08 21:37:41",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 16,
+      "items": 4,
       "errors": 0,
-      "ran_at": "2026-12-08 03:10:12",
+      "ran_at": "2026-12-08 21:16:25",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-08 03:10:11",
+      "ran_at": "2026-12-08 21:16:24",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,23 +477,23 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-08 03:04:57",
+      "ran_at": "2026-12-08 21:12:54",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 420,
-      "errors": 0,
-      "ran_at": "2026-12-08 02:52:44",
+      "items": 407,
+      "errors": 1,
+      "ran_at": "2026-12-08 21:00:41",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 107,
+      "items": 109,
       "errors": 0,
-      "ran_at": "2026-12-08 02:51:43",
+      "ran_at": "2026-12-08 21:00:12",
       "log": ""
     },
     {
@@ -519,6 +519,11 @@
     {
       "severidade": "ALTA",
       "categoria": "enrichment",
+      "msg": "PA Playwright SPA processou so 4 lots/run — patterns nao casam pra maioria dos condados"
+    },
+    {
+      "severidade": "ALTA",
+      "categoria": "enrichment",
       "msg": "Regrid enricher items=0 (verificar REGRID_API_KEY no GitHub Secrets)"
     },
     {
@@ -537,7 +542,7 @@
       "severidade": "ALTA",
       "categoria": "condado",
       "condado": "DUVAL",
-      "msg": "DUVAL: AUTH_FAIL provavel — 1 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em duval.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
+      "msg": "DUVAL: AUTH_FAIL provavel — 2 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em duval.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
     },
     {
       "severidade": "MEDIA",
