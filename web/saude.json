@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-10T04:53:53.270008+00:00",
+  "gerado_em": "2026-12-11T03:05:23.898526+00:00",
   "resumo": {
     "total_condados": 19,
-    "condados_verdes": 13,
-    "condados_amarelos": 0,
+    "condados_verdes": 12,
+    "condados_amarelos": 1,
     "condados_vermelhos": 3,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 513,
+    "total_lots_validos": 472,
     "lots_com_verdict_lotes": 67,
-    "problemas_criticos": 7,
-    "saude_geral_pct": 81
+    "problemas_criticos": 5,
+    "saude_geral_pct": 75
   },
   "condados": [
     {
@@ -39,19 +39,18 @@
       "nome": "Brevard County",
       "state": "FL",
       "url_sales": "https://brevard.realforeclose.com/",
-      "sales_futuras": 10,
-      "proxima_sale": "2026-12-10",
+      "sales_futuras": 9,
+      "proxima_sale": "2026-12-16",
       "ultima_sale": "2027-03-03",
-      "lots_validos": 94,
+      "lots_validos": 82,
       "cobertura": {
-        "address_pct": 97.9,
-        "value_pct": 97.9,
+        "address_pct": 97.6,
+        "value_pct": 97.6,
         "sqft_pct": 0.0
       },
       "decisoes": {
-        "LANCE": 24,
-        "REVISAR": 4,
-        "PASSA": 60,
+        "LANCE": 18,
+        "PASSA": 63,
         "null": 1
       },
       "quality_score": 84,
@@ -151,13 +150,13 @@
       "lots_validos": 43,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 79.1,
+        "value_pct": 86.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "PASSA": 43
       },
-      "quality_score": 96,
+      "quality_score": 97,
       "status": "verde",
       "issues": []
     },
@@ -166,19 +165,19 @@
       "nome": "Hillsborough County",
       "state": "FL",
       "url_sales": "https://hillsborough.realtaxdeed.com/",
-      "sales_futuras": 6,
-      "proxima_sale": "2026-12-10",
+      "sales_futuras": 5,
+      "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-03-04",
-      "lots_validos": 77,
+      "lots_validos": 62,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 94.8,
+        "value_pct": 93.5,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 46,
-        "REVISAR": 18,
-        "PASSA": 13
+        "LANCE": 36,
+        "REVISAR": 16,
+        "PASSA": 10
       },
       "quality_score": 99,
       "status": "verde",
@@ -220,18 +219,18 @@
       "lots_validos": 63,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 28.6,
+        "value_pct": 42.9,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 18,
-        "PASSA": 37,
-        "REVISAR": 8
+        "LANCE": 17,
+        "REVISAR": 13,
+        "PASSA": 33
       },
-      "quality_score": 89,
+      "quality_score": 91,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 45/63 — Regrid/PA falhou"
+        "assessed/just_value missing em 36/63 — Regrid/PA falhou"
       ]
     },
     {
@@ -280,24 +279,24 @@
       "state": "FL",
       "url_sales": "https://orange.realtaxdeed.com/",
       "sales_futuras": 3,
-      "proxima_sale": "2026-12-10",
-      "ultima_sale": "2027-01-21",
-      "lots_validos": 51,
+      "proxima_sale": "2027-01-07",
+      "ultima_sale": "2027-01-28",
+      "lots_validos": 37,
       "cobertura": {
-        "address_pct": 45.1,
-        "value_pct": 45.1,
+        "address_pct": 0.0,
+        "value_pct": 0.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 20,
-        "REVISAR": 4,
-        "PASSA": 27
+        "LANCE": 5,
+        "REVISAR": 1,
+        "PASSA": 31
       },
-      "quality_score": 80,
-      "status": "verde",
+      "quality_score": 65,
+      "status": "amarelo",
       "issues": [
-        "address missing em 28/51 (55%) — scraper de lot incompleto",
-        "assessed/just_value missing em 28/51 — Regrid/PA falhou"
+        "address missing em 37/37 (100%) — scraper de lot incompleto",
+        "assessed/just_value missing em 37/37 — Regrid/PA falhou"
       ]
     },
     {
@@ -329,19 +328,19 @@
       "nome": "Pasco County",
       "state": "FL",
       "url_sales": "https://pasco.realforeclose.com/",
-      "sales_futuras": 11,
-      "proxima_sale": "2026-12-10",
+      "sales_futuras": 10,
+      "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-16",
-      "lots_validos": 34,
+      "lots_validos": 31,
       "cobertura": {
-        "address_pct": 97.1,
-        "value_pct": 97.1,
+        "address_pct": 96.8,
+        "value_pct": 96.8,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 7,
-        "REVISAR": 1,
-        "PASSA": 21
+        "REVISAR": 2,
+        "PASSA": 22
       },
       "quality_score": 98,
       "status": "verde",
@@ -355,14 +354,14 @@
       "sales_futuras": 3,
       "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-18",
-      "lots_validos": 40,
+      "lots_validos": 41,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 55.0,
+        "value_pct": 53.7,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 14,
+        "LANCE": 15,
         "REVISAR": 5,
         "PASSA": 21
       },
@@ -420,17 +419,17 @@
       "sales_futuras": 9,
       "proxima_sale": "2026-12-11",
       "ultima_sale": "2027-02-03",
-      "lots_validos": 33,
+      "lots_validos": 35,
       "cobertura": {
-        "address_pct": 97.0,
-        "value_pct": 97.0,
+        "address_pct": 97.1,
+        "value_pct": 97.1,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 6,
-        "PASSA": 24
+        "PASSA": 29
       },
-      "quality_score": 98,
+      "quality_score": 99,
       "status": "verde",
       "issues": []
     }
@@ -441,15 +440,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-10 04:53:52",
+      "ran_at": "2026-12-11 03:05:23",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 512,
+      "items": 471,
       "errors": 0,
-      "ran_at": "2026-12-10 04:53:51",
+      "ran_at": "2026-12-11 03:05:22",
       "log": ""
     },
     {
@@ -457,15 +456,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-10 04:39:39",
+      "ran_at": "2026-12-11 02:51:09",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 0,
+      "items": 9,
       "errors": 0,
-      "ran_at": "2026-12-10 04:17:08",
+      "ran_at": "2026-12-11 02:26:49",
       "log": ""
     },
     {
@@ -473,7 +472,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-10 04:17:08",
+      "ran_at": "2026-12-11 02:26:49",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -481,32 +480,24 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-10 04:11:53",
+      "ran_at": "2026-12-11 02:21:34",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 428,
+      "items": 393,
       "errors": 0,
-      "ran_at": "2026-12-10 03:59:41",
+      "ran_at": "2026-12-11 02:09:22",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 110,
+      "items": 85,
       "errors": 0,
-      "ran_at": "2026-12-10 03:59:00",
+      "ran_at": "2026-12-11 02:08:29",
       "log": ""
-    },
-    {
-      "worker": "property_appraiser",
-      "status": "degraded",
-      "items": 23,
-      "errors": 158,
-      "ran_at": "2026-12-10 01:17:45",
-      "log": "DEGRADED: so 23/490 (5%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -514,16 +505,6 @@
       "severidade": "ALTA",
       "categoria": "worker",
       "msg": "Worker regrid_enricher com status degraded (0 items, 1 erros) — DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Invest"
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (23 items, 158 erros) — DEGRADED: so 23/490 (5%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "enrichment",
-      "msg": "PA Playwright SPA processou so 0 lots/run — patterns nao casam pra maioria dos condados"
     },
     {
       "severidade": "ALTA",
@@ -558,19 +539,19 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 45/63 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 36/63 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "ORANGE",
-      "msg": "ORANGE: address missing em 28/51 (55%) — scraper de lot incompleto"
+      "msg": "ORANGE: address missing em 37/37 (100%) — scraper de lot incompleto"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "ORANGE",
-      "msg": "ORANGE: assessed/just_value missing em 28/51 — Regrid/PA falhou"
+      "msg": "ORANGE: assessed/just_value missing em 37/37 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
@@ -595,7 +576,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-10"
+    "gerado_em": "2026-12-11"
   },
   "analises_lotes": [
     {
