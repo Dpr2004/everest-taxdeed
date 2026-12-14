@@ -1,8 +1,8 @@
 {
-  "gerado_em": "13/Dec/2026 06:00",
+  "gerado_em": "14/Dec/2026 01:13",
   "resumo": {
     "total_condados": 19,
-    "total_sales": 52,
+    "total_sales": 58,
     "total_lots": 500,
     "lances": 129,
     "estados": [
@@ -10,10 +10,6 @@
     ]
   },
   "semanas": [
-    {
-      "label": "07/Dec a 13/Dec/2026",
-      "sales": []
-    },
     {
       "label": "14/Dec a 20/Dec/2026",
       "sales": [
@@ -720,6 +716,89 @@
           "plataforma": "RealTaxDeed",
           "url_sales": "https://orange.realtaxdeed.com/",
           "url_clerk": "https://www.occompt.com/191/Tax-Deed-Sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        }
+      ]
+    },
+    {
+      "label": "01/Feb a 07/Feb/2027",
+      "sales": [
+        {
+          "id": 36675,
+          "data_fmt": "02/Feb/2027",
+          "dia_semana": "Ter",
+          "condado": "ALACHUA",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://alachua.realtaxdeed.com/",
+          "url_clerk": "https://www.alachuaclerk.org/court_services/tax_deeds.cfm",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 41835,
+          "data_fmt": "02/Feb/2027",
+          "dia_semana": "Ter",
+          "condado": "LEE",
+          "estado": "FL",
+          "horario": "10:00",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://lee.realtaxdeed.com/",
+          "url_clerk": "https://www.leeclerk.org/departments/courts/property-sales/tax-deed-sales",
+          "status": "SEM_ATIVIDADE_2026Q2",
+          "total_lots": 0
+        },
+        {
+          "id": 41080,
+          "data_fmt": "03/Feb/2027",
+          "dia_semana": "Qua",
+          "condado": "BREVARD",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealForeclose",
+          "url_sales": "https://brevard.realforeclose.com/",
+          "url_clerk": "https://www.brevardclerk.us/tax-deed-sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 42817,
+          "data_fmt": "03/Feb/2027",
+          "dia_semana": "Qua",
+          "condado": "PASCO",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealForeclose",
+          "url_sales": "https://pasco.realforeclose.com/",
+          "url_clerk": "https://www.pascoclerk.com/279/Tax-Deed-Sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 43156,
+          "data_fmt": "03/Feb/2027",
+          "dia_semana": "Qua",
+          "condado": "VOLUSIA",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealForeclose",
+          "url_sales": "https://volusia.realforeclose.com/",
+          "url_clerk": "https://www.clerk.org/courts/tax-deed-sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 38285,
+          "data_fmt": "04/Feb/2027",
+          "dia_semana": "Qui",
+          "condado": "HILLSBOROUGH",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://hillsborough.realtaxdeed.com/",
+          "url_clerk": "https://www.hillsclerk.com/Additional-Services/Foreclosures-and-Tax-Deeds",
           "status": "CONFIRMADO",
           "total_lots": 0
         }

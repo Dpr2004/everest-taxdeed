@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T06:00:38.770311+00:00",
+  "gerado_em": "2026-12-14T01:13:42.360988+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -437,7 +437,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-13 06:00:37",
+      "ran_at": "2026-12-14 01:13:41",
       "log": ""
     },
     {
@@ -445,7 +445,7 @@
       "status": "success",
       "items": 500,
       "errors": 0,
-      "ran_at": "2026-12-13 06:00:37",
+      "ran_at": "2026-12-14 01:13:40",
       "log": ""
     },
     {
@@ -453,7 +453,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-13 05:46:24",
+      "ran_at": "2026-12-14 00:59:28",
       "log": ""
     },
     {
@@ -461,7 +461,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-13 05:24:48",
+      "ran_at": "2026-12-14 00:36:35",
       "log": ""
     },
     {
@@ -469,7 +469,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-13 05:24:48",
+      "ran_at": "2026-12-14 00:36:34",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -477,23 +477,23 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-13 05:19:34",
+      "ran_at": "2026-12-14 00:31:19",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 364,
+      "items": 446,
       "errors": 0,
-      "ran_at": "2026-12-13 05:07:21",
+      "ran_at": "2026-12-14 00:19:07",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 56,
+      "items": 109,
       "errors": 0,
-      "ran_at": "2026-12-13 05:06:32",
+      "ran_at": "2026-12-14 00:17:50",
       "log": ""
     },
     {
@@ -573,7 +573,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-13"
+    "gerado_em": "2026-12-14"
   },
   "analises_lotes": [
     {
