@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-14",
+  "gerado_em": "2026-12-15",
   "total_candidatos": 30,
-  "total_leiloes": 23,
+  "total_leiloes": 24,
   "ratio_minimo": 4.0,
   "top_per_auction": 10,
   "max_bid_pct_market": "<= 50% just_value (ratio >= 2.0)",
@@ -135,6 +135,22 @@
       "status": "pending"
     },
     {
+      "parcel": "2222950",
+      "county": "Brevard",
+      "state": "FL",
+      "address": "3215 PLUMMER CIR MELBOURNE FL ",
+      "city": "TITUSVILLE",
+      "bid": 13337.15,
+      "just_value": 187310.0,
+      "ratio": 14.04,
+      "sale_date": "2026-12-16",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 14.04,
+      "status": "pending"
+    },
+    {
       "parcel": "22-35-15-51-V-88",
       "county": "Brevard",
       "state": "FL",
@@ -148,22 +164,6 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 9.33,
-      "status": "pending"
-    },
-    {
-      "parcel": "2222950",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "3585 SABLE PALM LN H",
-      "city": "TITUSVILLE",
-      "bid": 13337.15,
-      "just_value": 102280.0,
-      "ratio": 7.67,
-      "sale_date": "2026-12-16",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 7.67,
       "status": "pending"
     },
     {
