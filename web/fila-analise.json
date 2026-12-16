@@ -55,6 +55,22 @@
       "status": "pending"
     },
     {
+      "parcel": "23-28-15-0855-0000-0828",
+      "county": "Polk",
+      "state": "FL",
+      "address": "2208 DILLE ST",
+      "city": "LAKELAND",
+      "bid": 4153.59,
+      "just_value": 103395.0,
+      "ratio": 24.89,
+      "sale_date": "2026-12-17",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 24.89,
+      "status": "pending"
+    },
+    {
       "parcel": "0777176774",
       "county": "Hillsborough",
       "state": "FL",
@@ -228,22 +244,6 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 14.27,
-      "status": "pending"
-    },
-    {
-      "parcel": "26-28-28-5965-0000-5121",
-      "county": "Polk",
-      "state": "FL",
-      "address": "238 4TH ST NE",
-      "city": "WINTER HAVEN",
-      "bid": 13406.6,
-      "just_value": 189585.0,
-      "ratio": 14.14,
-      "sale_date": "2026-12-17",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 14.14,
       "status": "pending"
     },
     {
