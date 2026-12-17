@@ -1,16 +1,16 @@
 {
-  "gerado_em": "2026-12-16T22:24:54.755233+00:00",
+  "gerado_em": "2026-12-17T16:18:18.491688+00:00",
   "resumo": {
     "total_condados": 19,
-    "condados_verdes": 13,
-    "condados_amarelos": 1,
+    "condados_verdes": 14,
+    "condados_amarelos": 0,
     "condados_vermelhos": 2,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 538,
+    "total_lots_validos": 516,
     "lots_com_verdict_lotes": 67,
     "problemas_criticos": 6,
-    "saude_geral_pct": 81
+    "saude_geral_pct": 87
   },
   "condados": [
     {
@@ -39,18 +39,18 @@
       "nome": "Brevard County",
       "state": "FL",
       "url_sales": "https://brevard.realforeclose.com/",
-      "sales_futuras": 10,
-      "proxima_sale": "2026-12-16",
+      "sales_futuras": 9,
+      "proxima_sale": "2027-01-06",
       "ultima_sale": "2027-03-10",
-      "lots_validos": 102,
+      "lots_validos": 83,
       "cobertura": {
-        "address_pct": 98.0,
-        "value_pct": 98.0,
+        "address_pct": 97.6,
+        "value_pct": 97.6,
         "sqft_pct": 0.0
       },
       "decisoes": {
-        "LANCE": 21,
-        "PASSA": 60,
+        "LANCE": 16,
+        "PASSA": 59,
         "null": 1
       },
       "quality_score": 84,
@@ -62,8 +62,8 @@
       "nome": "Citrus County",
       "state": "FL",
       "url_sales": "https://citrus.realtaxdeed.com/",
-      "sales_futuras": 2,
-      "proxima_sale": "2026-12-16",
+      "sales_futuras": 1,
+      "proxima_sale": "2027-01-13",
       "ultima_sale": "2027-01-13",
       "lots_validos": 0,
       "cobertura": {
@@ -75,7 +75,7 @@
       "quality_score": 0,
       "status": "vermelho",
       "issues": [
-        "AUTH_FAIL provavel — 2 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em citrus.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
+        "AUTH_FAIL provavel — 1 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em citrus.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
       ]
     },
     {
@@ -144,20 +144,20 @@
       "nome": "Highlands County",
       "state": "FL",
       "url_sales": "https://highlands.realtaxdeed.com/",
-      "sales_futuras": 6,
-      "proxima_sale": "2026-12-16",
+      "sales_futuras": 5,
+      "proxima_sale": "2026-12-30",
       "ultima_sale": "2027-01-27",
-      "lots_validos": 60,
+      "lots_validos": 50,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 83.3,
+        "value_pct": 100.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 59,
-        "REVISAR": 1
+        "PASSA": 47,
+        "REVISAR": 3
       },
-      "quality_score": 97,
+      "quality_score": 100,
       "status": "verde",
       "issues": []
     },
@@ -217,21 +217,21 @@
       "sales_futuras": 5,
       "proxima_sale": "2027-01-05",
       "ultima_sale": "2027-02-09",
-      "lots_validos": 66,
+      "lots_validos": 70,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 30.3,
+        "value_pct": 30.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 17,
-        "REVISAR": 9,
-        "PASSA": 40
+        "LANCE": 18,
+        "REVISAR": 10,
+        "PASSA": 42
       },
       "quality_score": 89,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 46/66 — Regrid/PA falhou"
+        "assessed/just_value missing em 49/70 — Regrid/PA falhou"
       ]
     },
     {
@@ -279,23 +279,26 @@
       "nome": "Orange County",
       "state": "FL",
       "url_sales": "https://orange.realtaxdeed.com/",
-      "sales_futuras": 3,
+      "sales_futuras": 4,
       "proxima_sale": "2027-01-07",
-      "ultima_sale": "2027-01-28",
-      "lots_validos": 39,
+      "ultima_sale": "2027-02-04",
+      "lots_validos": 49,
       "cobertura": {
-        "address_pct": 53.8,
-        "value_pct": 53.8,
+        "address_pct": 42.9,
+        "value_pct": 42.9,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 20,
+        "LANCE": 21,
         "REVISAR": 4,
-        "PASSA": 15
+        "PASSA": 24
       },
-      "quality_score": 83,
+      "quality_score": 80,
       "status": "verde",
-      "issues": []
+      "issues": [
+        "address missing em 28/49 (57%) — scraper de lot incompleto",
+        "assessed/just_value missing em 28/49 — Regrid/PA falhou"
+      ]
     },
     {
       "codigo": "OSCEOLA",
@@ -307,19 +310,18 @@
       "ultima_sale": "2027-01-19",
       "lots_validos": 11,
       "cobertura": {
-        "address_pct": 0.0,
-        "value_pct": 0.0,
+        "address_pct": 90.9,
+        "value_pct": 90.9,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 11
+        "LANCE": 1,
+        "PASSA": 6,
+        "REVISAR": 4
       },
-      "quality_score": 65,
-      "status": "amarelo",
-      "issues": [
-        "address missing em 11/11 (100%) — scraper de lot incompleto",
-        "assessed/just_value missing em 11/11 — Regrid/PA falhou"
-      ]
+      "quality_score": 96,
+      "status": "verde",
+      "issues": []
     },
     {
       "codigo": "PASCO",
@@ -329,18 +331,18 @@
       "sales_futuras": 10,
       "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-16",
-      "lots_validos": 34,
+      "lots_validos": 37,
       "cobertura": {
-        "address_pct": 97.1,
-        "value_pct": 97.1,
+        "address_pct": 97.3,
+        "value_pct": 97.3,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 7,
+        "LANCE": 8,
         "REVISAR": 1,
-        "PASSA": 16
+        "PASSA": 23
       },
-      "quality_score": 98,
+      "quality_score": 99,
       "status": "verde",
       "issues": []
     },
@@ -352,18 +354,18 @@
       "sales_futuras": 3,
       "proxima_sale": "2026-12-17",
       "ultima_sale": "2027-02-18",
-      "lots_validos": 49,
+      "lots_validos": 50,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 59.2,
+        "value_pct": 60.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 19,
+        "LANCE": 20,
         "REVISAR": 6,
         "PASSA": 24
       },
-      "quality_score": 93,
+      "quality_score": 94,
       "status": "verde",
       "issues": []
     },
@@ -372,22 +374,22 @@
       "nome": "Putnam County",
       "state": "FL",
       "url_sales": "https://putnam.realtaxdeed.com/",
-      "sales_futuras": 3,
-      "proxima_sale": "2026-12-16",
+      "sales_futuras": 2,
+      "proxima_sale": "2027-01-13",
       "ultima_sale": "2027-01-27",
-      "lots_validos": 30,
+      "lots_validos": 20,
       "cobertura": {
         "address_pct": 100.0,
         "value_pct": 0.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 30
+        "PASSA": 20
       },
       "quality_score": 85,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 30/30 — Regrid/PA falhou"
+        "assessed/just_value missing em 20/20 — Regrid/PA falhou"
       ]
     },
     {
@@ -414,18 +416,18 @@
       "nome": "Volusia County",
       "state": "FL",
       "url_sales": "https://volusia.realforeclose.com/",
-      "sales_futuras": 8,
-      "proxima_sale": "2026-12-16",
-      "ultima_sale": "2027-02-03",
-      "lots_validos": 31,
+      "sales_futuras": 9,
+      "proxima_sale": "2026-12-18",
+      "ultima_sale": "2027-02-08",
+      "lots_validos": 30,
       "cobertura": {
-        "address_pct": 96.8,
-        "value_pct": 96.8,
+        "address_pct": 96.7,
+        "value_pct": 96.7,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 5,
-        "PASSA": 18
+        "PASSA": 21
       },
       "quality_score": 98,
       "status": "verde",
@@ -438,15 +440,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-16 22:24:53",
+      "ran_at": "2026-12-17 16:18:17",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 537,
+      "items": 515,
       "errors": 0,
-      "ran_at": "2026-12-16 22:24:52",
+      "ran_at": "2026-12-17 16:18:16",
       "log": ""
     },
     {
@@ -454,7 +456,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-16 22:10:40",
+      "ran_at": "2026-12-17 16:04:04",
       "log": ""
     },
     {
@@ -462,7 +464,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-16 21:53:05",
+      "ran_at": "2026-12-17 15:47:17",
       "log": ""
     },
     {
@@ -470,7 +472,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-16 21:53:05",
+      "ran_at": "2026-12-17 15:47:17",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -478,23 +480,23 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-16 21:47:49",
+      "ran_at": "2026-12-17 15:42:01",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 451,
+      "items": 454,
       "errors": 0,
-      "ran_at": "2026-12-16 21:35:37",
+      "ran_at": "2026-12-17 15:29:49",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 108,
+      "items": 105,
       "errors": 0,
-      "ran_at": "2026-12-16 21:35:00",
+      "ran_at": "2026-12-17 15:28:40",
       "log": ""
     },
     {
@@ -537,7 +539,7 @@
       "severidade": "ALTA",
       "categoria": "condado",
       "condado": "CITRUS",
-      "msg": "CITRUS: AUTH_FAIL provavel — 2 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em citrus.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
+      "msg": "CITRUS: AUTH_FAIL provavel — 1 sale(s) detectado(s) mas 0 lots scrapeados. Acao: registrar conta em citrus.realtaxdeed.com usando mesma credencial REALAUCTION_USER"
     },
     {
       "severidade": "MEDIA",
@@ -549,32 +551,32 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 46/66 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 49/70 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
-      "condado": "OSCEOLA",
-      "msg": "OSCEOLA: address missing em 11/11 (100%) — scraper de lot incompleto"
+      "condado": "ORANGE",
+      "msg": "ORANGE: address missing em 28/49 (57%) — scraper de lot incompleto"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
-      "condado": "OSCEOLA",
-      "msg": "OSCEOLA: assessed/just_value missing em 11/11 — Regrid/PA falhou"
+      "condado": "ORANGE",
+      "msg": "ORANGE: assessed/just_value missing em 28/49 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "PUTNAM",
-      "msg": "PUTNAM: assessed/just_value missing em 30/30 — Regrid/PA falhou"
+      "msg": "PUTNAM: assessed/just_value missing em 20/20 — Regrid/PA falhou"
     }
   ],
   "fila_status": {
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-16"
+    "gerado_em": "2026-12-17"
   },
   "analises_lotes": [
     {
