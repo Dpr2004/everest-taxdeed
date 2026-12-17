@@ -1,10 +1,10 @@
 {
-  "gerado_em": "17/Dec/2026 16:18",
+  "gerado_em": "17/Dec/2026 19:04",
   "resumo": {
     "total_condados": 19,
     "total_sales": 53,
     "total_lots": 500,
-    "lances": 136,
+    "lances": 137,
     "estados": [
       "FL"
     ]
@@ -1618,6 +1618,28 @@
       "decisao": "LANCE",
       "max_bid": 89978.0,
       "profit": 155268.94,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
+      "id": 165731,
+      "condado": "ORANGE",
+      "estado": "FL",
+      "sale_date": "2027-01-28",
+      "parcel_id": "252328498633002",
+      "address": "6165 CARRIER DR UNIT 3002",
+      "city": "ORLANDO",
+      "zip": "32819",
+      "min_bid": 13106.37,
+      "assessed_value": 156512.0,
+      "just_value": null,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 90.0,
+      "roi": 1.4537,
+      "decisao": "LANCE",
+      "max_bid": 30315.34,
+      "profit": 78816.01,
       "fema_zone": null,
       "fema_risk": null
     },
@@ -11718,28 +11740,6 @@
       "profit": -217652.12,
       "fema_zone": null,
       "fema_risk": null
-    },
-    {
-      "id": 149795,
-      "condado": "PASCO",
-      "estado": "FL",
-      "sale_date": "2026-12-30",
-      "parcel_id": "23-26-21-0020-02400-0010",
-      "address": "3810 AUTUMN PALM DR",
-      "city": "ZEPHYRHILLS, 33541",
-      "zip": null,
-      "min_bid": 428527.88,
-      "assessed_value": null,
-      "just_value": 162211.0,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.7067,
-      "decisao": "PASSA",
-      "max_bid": 33803.13,
-      "profit": -332148.88,
-      "fema_zone": null,
-      "fema_risk": null
     }
   ],
   "condados": [
@@ -11949,7 +11949,7 @@
       "horario_et": "10:00",
       "cadencia_texto": "A verificar no site do clerk",
       "total_sales": 4,
-      "total_lots": 333
+      "total_lots": 334
     },
     {
       "codigo": "OSCEOLA",

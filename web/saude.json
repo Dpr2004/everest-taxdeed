@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T16:18:18.491688+00:00",
+  "gerado_em": "2026-12-17T19:04:24.894340+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -7,7 +7,7 @@
     "condados_vermelhos": 2,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 516,
+    "total_lots_validos": 517,
     "lots_com_verdict_lotes": 67,
     "problemas_criticos": 6,
     "saude_geral_pct": 87
@@ -282,22 +282,22 @@
       "sales_futuras": 4,
       "proxima_sale": "2027-01-07",
       "ultima_sale": "2027-02-04",
-      "lots_validos": 49,
+      "lots_validos": 50,
       "cobertura": {
-        "address_pct": 42.9,
-        "value_pct": 42.9,
+        "address_pct": 44.0,
+        "value_pct": 44.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 21,
+        "LANCE": 22,
         "REVISAR": 4,
         "PASSA": 24
       },
       "quality_score": 80,
       "status": "verde",
       "issues": [
-        "address missing em 28/49 (57%) — scraper de lot incompleto",
-        "assessed/just_value missing em 28/49 — Regrid/PA falhou"
+        "address missing em 28/50 (56%) — scraper de lot incompleto",
+        "assessed/just_value missing em 28/50 — Regrid/PA falhou"
       ]
     },
     {
@@ -340,7 +340,7 @@
       "decisoes": {
         "LANCE": 8,
         "REVISAR": 1,
-        "PASSA": 23
+        "PASSA": 22
       },
       "quality_score": 99,
       "status": "verde",
@@ -440,15 +440,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-17 16:18:17",
+      "ran_at": "2026-12-17 19:04:23",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 515,
+      "items": 516,
       "errors": 0,
-      "ran_at": "2026-12-17 16:18:16",
+      "ran_at": "2026-12-17 19:04:23",
       "log": ""
     },
     {
@@ -456,7 +456,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-17 16:04:04",
+      "ran_at": "2026-12-17 18:50:10",
       "log": ""
     },
     {
@@ -464,7 +464,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-17 15:47:17",
+      "ran_at": "2026-12-17 18:33:33",
       "log": ""
     },
     {
@@ -472,7 +472,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-17 15:47:17",
+      "ran_at": "2026-12-17 18:33:32",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -480,15 +480,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-17 15:42:01",
+      "ran_at": "2026-12-17 18:28:17",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 454,
+      "items": 422,
       "errors": 0,
-      "ran_at": "2026-12-17 15:29:49",
+      "ran_at": "2026-12-17 18:16:05",
       "log": ""
     },
     {
@@ -496,16 +496,16 @@
       "status": "success",
       "items": 105,
       "errors": 0,
-      "ran_at": "2026-12-17 15:28:40",
+      "ran_at": "2026-12-17 18:14:57",
       "log": ""
     },
     {
       "worker": "property_appraiser",
       "status": "degraded",
-      "items": 19,
-      "errors": 157,
-      "ran_at": "2026-12-16 20:09:55",
-      "log": "DEGRADED: so 19/520 (4%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "items": 39,
+      "errors": 164,
+      "ran_at": "2026-12-17 17:05:39",
+      "log": "DEGRADED: so 39/516 (8%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -517,7 +517,7 @@
     {
       "severidade": "ALTA",
       "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (19 items, 157 erros) — DEGRADED: so 19/520 (4%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "msg": "Worker property_appraiser com status degraded (39 items, 164 erros) — DEGRADED: so 39/516 (8%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     },
     {
       "severidade": "ALTA",
@@ -557,13 +557,13 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "ORANGE",
-      "msg": "ORANGE: address missing em 28/49 (57%) — scraper de lot incompleto"
+      "msg": "ORANGE: address missing em 28/50 (56%) — scraper de lot incompleto"
     },
     {
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "ORANGE",
-      "msg": "ORANGE: assessed/just_value missing em 28/49 — Regrid/PA falhou"
+      "msg": "ORANGE: assessed/just_value missing em 28/50 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
