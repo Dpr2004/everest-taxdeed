@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T18:58:18.313080+00:00",
+  "gerado_em": "2026-12-19T18:26:53.603987+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -217,21 +217,21 @@
       "sales_futuras": 5,
       "proxima_sale": "2027-01-05",
       "ultima_sale": "2027-02-09",
-      "lots_validos": 70,
+      "lots_validos": 71,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 30.0,
+        "value_pct": 31.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 18,
         "REVISAR": 10,
-        "PASSA": 42
+        "PASSA": 43
       },
       "quality_score": 89,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 49/70 — Regrid/PA falhou"
+        "assessed/just_value missing em 49/71 — Regrid/PA falhou"
       ]
     },
     {
@@ -284,21 +284,18 @@
       "ultima_sale": "2027-02-04",
       "lots_validos": 50,
       "cobertura": {
-        "address_pct": 44.0,
-        "value_pct": 44.0,
+        "address_pct": 64.0,
+        "value_pct": 64.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 22,
-        "REVISAR": 4,
-        "PASSA": 24
+        "LANCE": 25,
+        "REVISAR": 8,
+        "PASSA": 17
       },
-      "quality_score": 80,
+      "quality_score": 87,
       "status": "verde",
-      "issues": [
-        "address missing em 28/50 (56%) — scraper de lot incompleto",
-        "assessed/just_value missing em 28/50 — Regrid/PA falhou"
-      ]
+      "issues": []
     },
     {
       "codigo": "OSCEOLA",
@@ -417,18 +414,18 @@
       "nome": "Volusia County",
       "state": "FL",
       "url_sales": "https://volusia.realforeclose.com/",
-      "sales_futuras": 9,
-      "proxima_sale": "2026-12-18",
+      "sales_futuras": 8,
+      "proxima_sale": "2026-12-23",
       "ultima_sale": "2027-02-08",
-      "lots_validos": 30,
+      "lots_validos": 29,
       "cobertura": {
-        "address_pct": 96.7,
-        "value_pct": 96.7,
+        "address_pct": 96.6,
+        "value_pct": 96.6,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 5,
-        "PASSA": 25
+        "PASSA": 24
       },
       "quality_score": 98,
       "status": "verde",
@@ -441,7 +438,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-18 18:58:17",
+      "ran_at": "2026-12-19 18:26:52",
       "log": ""
     },
     {
@@ -449,7 +446,7 @@
       "status": "success",
       "items": 461,
       "errors": 0,
-      "ran_at": "2026-12-18 18:58:16",
+      "ran_at": "2026-12-19 18:26:52",
       "log": ""
     },
     {
@@ -457,7 +454,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-18 18:44:04",
+      "ran_at": "2026-12-19 18:12:39",
       "log": ""
     },
     {
@@ -465,7 +462,7 @@
       "status": "success",
       "items": 2,
       "errors": 0,
-      "ran_at": "2026-12-18 18:19:13",
+      "ran_at": "2026-12-19 17:48:07",
       "log": ""
     },
     {
@@ -473,7 +470,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-18 18:19:12",
+      "ran_at": "2026-12-19 17:48:06",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -481,32 +478,32 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-18 18:13:57",
+      "ran_at": "2026-12-19 17:42:51",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 421,
+      "items": 347,
       "errors": 0,
-      "ran_at": "2026-12-18 18:01:45",
+      "ran_at": "2026-12-19 17:30:39",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 81,
+      "items": 51,
       "errors": 0,
-      "ran_at": "2026-12-18 18:00:23",
+      "ran_at": "2026-12-19 17:29:20",
       "log": ""
     },
     {
       "worker": "property_appraiser",
       "status": "degraded",
       "items": 44,
-      "errors": 161,
-      "ran_at": "2026-12-18 16:37:51",
-      "log": "DEGRADED: so 44/462 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "errors": 158,
+      "ran_at": "2026-12-19 15:42:11",
+      "log": "DEGRADED: so 44/461 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -518,7 +515,7 @@
     {
       "severidade": "ALTA",
       "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (44 items, 161 erros) — DEGRADED: so 44/462 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
+      "msg": "Worker property_appraiser com status degraded (44 items, 158 erros) — DEGRADED: so 44/461 (10%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     },
     {
       "severidade": "ALTA",
@@ -552,19 +549,7 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 49/70 — Regrid/PA falhou"
-    },
-    {
-      "severidade": "MEDIA",
-      "categoria": "condado",
-      "condado": "ORANGE",
-      "msg": "ORANGE: address missing em 28/50 (56%) — scraper de lot incompleto"
-    },
-    {
-      "severidade": "MEDIA",
-      "categoria": "condado",
-      "condado": "ORANGE",
-      "msg": "ORANGE: assessed/just_value missing em 28/50 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 49/71 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
@@ -583,7 +568,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-18"
+    "gerado_em": "2026-12-19"
   },
   "analises_lotes": [
     {
