@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T20:21:44.437928+00:00",
+  "gerado_em": "2026-12-25T16:59:10.418969+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -7,7 +7,7 @@
     "condados_vermelhos": 2,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 517,
+    "total_lots_validos": 519,
     "lots_com_verdict_lotes": 67,
     "problemas_criticos": 6,
     "saude_geral_pct": 87
@@ -50,7 +50,7 @@
       },
       "decisoes": {
         "LANCE": 16,
-        "PASSA": 60,
+        "PASSA": 59,
         "null": 1
       },
       "quality_score": 84,
@@ -217,21 +217,21 @@
       "sales_futuras": 6,
       "proxima_sale": "2027-01-05",
       "ultima_sale": "2027-02-23",
-      "lots_validos": 85,
+      "lots_validos": 87,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 27.1,
+        "value_pct": 28.7,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 21,
-        "REVISAR": 11,
+        "LANCE": 22,
+        "REVISAR": 12,
         "PASSA": 53
       },
       "quality_score": 89,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 62/85 — Regrid/PA falhou"
+        "assessed/just_value missing em 62/87 — Regrid/PA falhou"
       ]
     },
     {
@@ -337,7 +337,7 @@
       },
       "decisoes": {
         "LANCE": 2,
-        "PASSA": 24
+        "PASSA": 23
       },
       "quality_score": 100,
       "status": "verde",
@@ -439,15 +439,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-24 20:21:43",
+      "ran_at": "2026-12-25 16:59:09",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 516,
+      "items": 518,
       "errors": 0,
-      "ran_at": "2026-12-24 20:21:42",
+      "ran_at": "2026-12-25 16:59:08",
       "log": ""
     },
     {
@@ -455,15 +455,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-24 20:07:30",
+      "ran_at": "2026-12-25 16:44:56",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 2,
+      "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-24 19:42:17",
+      "ran_at": "2026-12-25 16:19:43",
       "log": ""
     },
     {
@@ -471,7 +471,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-24 19:42:17",
+      "ran_at": "2026-12-25 16:19:43",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -479,7 +479,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-24 19:39:20",
+      "ran_at": "2026-12-25 16:16:46",
       "log": ""
     },
     {
@@ -487,7 +487,7 @@
       "status": "success",
       "items": 391,
       "errors": 0,
-      "ran_at": "2026-12-24 19:27:07",
+      "ran_at": "2026-12-25 16:04:34",
       "log": ""
     },
     {
@@ -495,7 +495,7 @@
       "status": "success",
       "items": 56,
       "errors": 0,
-      "ran_at": "2026-12-24 19:26:44",
+      "ran_at": "2026-12-25 16:04:10",
       "log": ""
     },
     {
@@ -521,7 +521,7 @@
     {
       "severidade": "ALTA",
       "categoria": "enrichment",
-      "msg": "PA Playwright SPA processou so 2 lots/run — patterns nao casam pra maioria dos condados"
+      "msg": "PA Playwright SPA processou so 0 lots/run — patterns nao casam pra maioria dos condados"
     },
     {
       "severidade": "ALTA",
@@ -550,7 +550,7 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 62/85 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 62/87 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
@@ -569,7 +569,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-24"
+    "gerado_em": "2026-12-25"
   },
   "analises_lotes": [
     {

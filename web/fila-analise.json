@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24",
+  "gerado_em": "2026-12-25",
   "total_candidatos": 30,
   "total_leiloes": 23,
   "ratio_minimo": 4.0,
@@ -52,6 +52,22 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 10.89,
+      "status": "pending"
+    },
+    {
+      "parcel": "31-44-27-09-00006.0220",
+      "county": "Lee",
+      "state": "FL",
+      "address": "16 CHARWOOD CIR",
+      "city": "LEHIGH ACRES",
+      "bid": 14343.96,
+      "just_value": 176413.0,
+      "ratio": 12.3,
+      "sale_date": "2027-01-05",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 10.45,
       "status": "pending"
     },
     {
@@ -148,6 +164,22 @@
       "workers_score": 0.0,
       "workers_decision": "REVISAR",
       "ranking_score": 5.64,
+      "status": "pending"
+    },
+    {
+      "parcel": "32-44-23-C4-05949.0010",
+      "county": "Lee",
+      "state": "FL",
+      "address": "2912 SURFSIDE BLVD",
+      "city": "CAPE CORAL",
+      "bid": 7088.55,
+      "just_value": 30379.0,
+      "ratio": 4.29,
+      "sale_date": "2027-01-05",
+      "flood_zone": "",
+      "workers_score": 0.0,
+      "workers_decision": "REVISAR",
+      "ranking_score": 3.64,
       "status": "pending"
     },
     {
@@ -452,38 +484,6 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 12.03,
-      "status": "pending"
-    },
-    {
-      "parcel": "2830661",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "1424 KRIN CT NE",
-      "city": "PALM BAY",
-      "bid": 24483.24,
-      "just_value": 231810.0,
-      "ratio": 9.47,
-      "sale_date": "2027-01-13",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 9.47,
-      "status": "pending"
-    },
-    {
-      "parcel": "8002-0043-17",
-      "county": "Marion",
-      "state": "FL",
-      "address": "3663 SW 147TH PL",
-      "city": "OCALA",
-      "bid": 20957.75,
-      "just_value": 85668.0,
-      "ratio": 4.09,
-      "sale_date": "2027-01-13",
-      "flood_zone": "",
-      "workers_score": 70.5,
-      "workers_decision": "REVISAR",
-      "ranking_score": 4.09,
       "status": "pending"
     }
   ]
