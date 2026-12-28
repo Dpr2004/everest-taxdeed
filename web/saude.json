@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T19:21:18.871685+00:00",
+  "gerado_em": "2026-12-28T20:29:01.612436+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -7,9 +7,9 @@
     "condados_vermelhos": 2,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 519,
+    "total_lots_validos": 521,
     "lots_com_verdict_lotes": 67,
-    "problemas_criticos": 6,
+    "problemas_criticos": 5,
     "saude_geral_pct": 87
   },
   "condados": [
@@ -50,7 +50,7 @@
       },
       "decisoes": {
         "LANCE": 16,
-        "PASSA": 59,
+        "PASSA": 57,
         "null": 1
       },
       "quality_score": 84,
@@ -144,17 +144,17 @@
       "nome": "Highlands County",
       "state": "FL",
       "url_sales": "https://highlands.realtaxdeed.com/",
-      "sales_futuras": 6,
+      "sales_futuras": 7,
       "proxima_sale": "2026-12-30",
-      "ultima_sale": "2027-02-10",
-      "lots_validos": 62,
+      "ultima_sale": "2027-02-17",
+      "lots_validos": 63,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 83.9,
+        "value_pct": 82.5,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 59,
+        "PASSA": 60,
         "REVISAR": 3
       },
       "quality_score": 97,
@@ -326,10 +326,10 @@
       "nome": "Pasco County",
       "state": "FL",
       "url_sales": "https://pasco.realforeclose.com/",
-      "sales_futuras": 8,
+      "sales_futuras": 9,
       "proxima_sale": "2026-12-30",
-      "ultima_sale": "2027-02-16",
-      "lots_validos": 32,
+      "ultima_sale": "2027-03-17",
+      "lots_validos": 33,
       "cobertura": {
         "address_pct": 100.0,
         "value_pct": 100.0,
@@ -337,7 +337,7 @@
       },
       "decisoes": {
         "LANCE": 2,
-        "PASSA": 23
+        "PASSA": 24
       },
       "quality_score": 100,
       "status": "verde",
@@ -439,15 +439,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-27 19:21:18",
+      "ran_at": "2026-12-28 20:29:00",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 518,
+      "items": 520,
       "errors": 0,
-      "ran_at": "2026-12-27 19:21:14",
+      "ran_at": "2026-12-28 20:28:59",
       "log": ""
     },
     {
@@ -455,7 +455,7 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-27 19:07:02",
+      "ran_at": "2026-12-28 20:14:46",
       "log": ""
     },
     {
@@ -463,7 +463,7 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-27 18:42:18",
+      "ran_at": "2026-12-28 19:53:01",
       "log": ""
     },
     {
@@ -471,7 +471,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-27 18:42:17",
+      "ran_at": "2026-12-28 19:53:00",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -479,32 +479,24 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-27 18:37:02",
+      "ran_at": "2026-12-28 19:47:45",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 391,
+      "items": 501,
       "errors": 0,
-      "ran_at": "2026-12-27 18:24:49",
+      "ran_at": "2026-12-28 19:35:33",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 56,
+      "items": 112,
       "errors": 0,
-      "ran_at": "2026-12-27 18:23:31",
+      "ran_at": "2026-12-28 19:34:16",
       "log": ""
-    },
-    {
-      "worker": "property_appraiser",
-      "status": "degraded",
-      "items": 49,
-      "errors": 154,
-      "ran_at": "2026-12-27 17:16:29",
-      "log": "DEGRADED: so 49/519 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     }
   ],
   "problemas": [
@@ -512,11 +504,6 @@
       "severidade": "ALTA",
       "categoria": "worker",
       "msg": "Worker regrid_enricher com status degraded (0 items, 1 erros) — DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Invest"
-    },
-    {
-      "severidade": "ALTA",
-      "categoria": "worker",
-      "msg": "Worker property_appraiser com status degraded (49 items, 154 erros) — DEGRADED: so 49/519 (9%) processados. Esperado >10%. Provavel parser quebrado pra maioria dos condados."
     },
     {
       "severidade": "ALTA",
@@ -569,7 +556,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-27"
+    "gerado_em": "2026-12-28"
   },
   "analises_lotes": [
     {

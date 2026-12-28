@@ -1,8 +1,8 @@
 {
-  "gerado_em": "27/Dec/2026 19:21",
+  "gerado_em": "28/Dec/2026 20:29",
   "resumo": {
     "total_condados": 19,
-    "total_sales": 55,
+    "total_sales": 60,
     "total_lots": 500,
     "lances": 119,
     "estados": [
@@ -10,10 +10,6 @@
     ]
   },
   "semanas": [
-    {
-      "label": "21/Dec a 27/Dec/2026",
-      "sales": []
-    },
     {
       "label": "28/Dec a 03/Jan/2027",
       "sales": [
@@ -759,6 +755,76 @@
           "plataforma": "RealForeclose",
           "url_sales": "https://pasco.realforeclose.com/",
           "url_clerk": "https://www.pascoclerk.com/279/Tax-Deed-Sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        }
+      ]
+    },
+    {
+      "label": "15/Feb a 21/Feb/2027",
+      "sales": [
+        {
+          "id": 39861,
+          "data_fmt": "16/Feb/2027",
+          "dia_semana": "Ter",
+          "condado": "ALACHUA",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://alachua.realtaxdeed.com/",
+          "url_clerk": "https://www.alachuaclerk.org/court_services/tax_deeds.cfm",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 39821,
+          "data_fmt": "16/Feb/2027",
+          "dia_semana": "Ter",
+          "condado": "PASCO",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealForeclose",
+          "url_sales": "https://pasco.realforeclose.com/",
+          "url_clerk": "https://www.pascoclerk.com/279/Tax-Deed-Sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 40100,
+          "data_fmt": "17/Feb/2027",
+          "dia_semana": "Qua",
+          "condado": "BREVARD",
+          "estado": "FL",
+          "horario": "Verificar",
+          "plataforma": "RealForeclose",
+          "url_sales": "https://brevard.realforeclose.com/",
+          "url_clerk": "https://www.brevardclerk.us/tax-deed-sales",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 46857,
+          "data_fmt": "17/Feb/2027",
+          "dia_semana": "Qua",
+          "condado": "HIGHLANDS",
+          "estado": "FL",
+          "horario": "10:00",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://highlands.realtaxdeed.com/",
+          "url_clerk": "https://www.highlandsclerkfl.gov/clerk_to_the_board/tax_deeds/tax_deed_sales.php",
+          "status": "CONFIRMADO",
+          "total_lots": 0
+        },
+        {
+          "id": 40283,
+          "data_fmt": "18/Feb/2027",
+          "dia_semana": "Qui",
+          "condado": "POLK",
+          "estado": "FL",
+          "horario": "09:30",
+          "plataforma": "RealTaxDeed",
+          "url_sales": "https://polk.realtaxdeed.com/",
+          "url_clerk": "https://www.polkclerkfl.gov/189/Tax-Deeds",
           "status": "CONFIRMADO",
           "total_lots": 0
         }
@@ -5867,6 +5933,28 @@
       "decisao": "PASSA",
       "max_bid": 0.0,
       "profit": -26079.94,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
+      "id": 173712,
+      "condado": "HIGHLANDS",
+      "estado": "FL",
+      "sale_date": "2027-02-17",
+      "parcel_id": "C-22-37-30-110-1030-0390",
+      "address": "247 DARGEN DR",
+      "city": "LAKE PLACID",
+      "zip": "33852",
+      "min_bid": 2064.2,
+      "assessed_value": null,
+      "just_value": null,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 0.0,
+      "roi": -0.7879,
+      "decisao": "PASSA",
+      "max_bid": 0.0,
+      "profit": -26077.38,
       "fema_zone": null,
       "fema_risk": null
     },
@@ -11305,6 +11393,28 @@
       "fema_risk": null
     },
     {
+      "id": 173766,
+      "condado": "PASCO",
+      "estado": "FL",
+      "sale_date": "2027-03-17",
+      "parcel_id": "33-24-16-0070-00000-2870",
+      "address": "13937 ETHEL AVENUE",
+      "city": "HUDSON, 34667",
+      "zip": null,
+      "min_bid": 341304.86,
+      "assessed_value": null,
+      "just_value": 170040.0,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 0.0,
+      "roi": -0.623,
+      "decisao": "PASSA",
+      "max_bid": 38594.48,
+      "profit": -238803.58,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
       "id": 158250,
       "condado": "BREVARD",
       "estado": "FL",
@@ -11721,50 +11831,6 @@
       "profit": -179994.66,
       "fema_zone": null,
       "fema_risk": null
-    },
-    {
-      "id": 144843,
-      "condado": "BREVARD",
-      "estado": "FL",
-      "sale_date": "2027-02-10",
-      "parcel_id": "2708297",
-      "address": "709 RICHARD ST",
-      "city": "SATELLITE BEACH",
-      "zip": "32937",
-      "min_bid": 421130.21,
-      "assessed_value": 479740.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.1579,
-      "decisao": "PASSA",
-      "max_bid": 228130.88,
-      "profit": -76443.53,
-      "fema_zone": null,
-      "fema_risk": null
-    },
-    {
-      "id": 164054,
-      "condado": "BREVARD",
-      "estado": "FL",
-      "sale_date": "2027-02-17",
-      "parcel_id": "2628792",
-      "address": "7201 RALSTON ST",
-      "city": "MELBOURNE",
-      "zip": "32940",
-      "min_bid": 425394.73,
-      "assessed_value": 226480.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.5915,
-      "decisao": "PASSA",
-      "max_bid": 73135.76,
-      "profit": -278757.37,
-      "fema_zone": null,
-      "fema_risk": null
     }
   ],
   "condados": [
@@ -11877,8 +11943,8 @@
       "status": "CONFIRMADO",
       "horario_et": "10:00",
       "cadencia_texto": "A verificar no site do clerk",
-      "total_sales": 6,
-      "total_lots": 349
+      "total_sales": 7,
+      "total_lots": 350
     },
     {
       "codigo": "HILLSBOROUGH",
@@ -12005,8 +12071,8 @@
       "status": "CONFIRMADO",
       "horario_et": "Verificar",
       "cadencia_texto": "A verificar no site do clerk",
-      "total_sales": 8,
-      "total_lots": 280
+      "total_sales": 9,
+      "total_lots": 281
     },
     {
       "codigo": "POLK",
