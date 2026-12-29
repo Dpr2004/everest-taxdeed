@@ -1,10 +1,10 @@
 {
-  "gerado_em": "29/Dec/2026 17:44",
+  "gerado_em": "29/Dec/2026 21:38",
   "resumo": {
     "total_condados": 19,
     "total_sales": 60,
     "total_lots": 500,
-    "lances": 118,
+    "lances": 119,
     "estados": [
       "FL"
     ]
@@ -1037,6 +1037,28 @@
       "sale_date": "2027-01-21",
       "parcel_id": "312427700700204",
       "address": "14200 AVALON RD UNIT 304",
+      "city": "WINTER GARDEN",
+      "zip": "34787",
+      "min_bid": 7114.04,
+      "assessed_value": 182800.0,
+      "just_value": null,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 90.0,
+      "roi": 2.1067,
+      "decisao": "LANCE",
+      "max_bid": 46403.6,
+      "profit": 105365.56,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
+      "id": 174962,
+      "condado": "ORANGE",
+      "estado": "FL",
+      "sale_date": "2027-01-21",
+      "parcel_id": "312427700700213",
+      "address": "14200 AVALON RD UNIT 313",
       "city": "WINTER GARDEN",
       "zip": "34787",
       "min_bid": 7114.04,
@@ -10909,6 +10931,28 @@
       "fema_risk": null
     },
     {
+      "id": 174811,
+      "condado": "PASCO",
+      "estado": "FL",
+      "sale_date": "2027-01-11",
+      "parcel_id": "11-25-16-0130-00000-5940",
+      "address": "8700 HUNTSMAN LN",
+      "city": "PORT RICHEY, 34668",
+      "zip": null,
+      "min_bid": 252648.04,
+      "assessed_value": null,
+      "just_value": 238123.0,
+      "building_sqft": null,
+      "year_built": null,
+      "score": 0.0,
+      "roi": -0.3238,
+      "decisao": "PASSA",
+      "max_bid": 80261.28,
+      "profit": -96905.85,
+      "fema_zone": null,
+      "fema_risk": null
+    },
+    {
       "id": 154213,
       "condado": "PASCO",
       "estado": "FL",
@@ -11787,50 +11831,6 @@
       "profit": -198207.81,
       "fema_zone": null,
       "fema_risk": null
-    },
-    {
-      "id": 145668,
-      "condado": "PASCO",
-      "estado": "FL",
-      "sale_date": "2027-01-11",
-      "parcel_id": "14-24-16-004A-00000-2650",
-      "address": "8511 HORIZON LANE",
-      "city": "HUDSON, 34667",
-      "zip": null,
-      "min_bid": 381303.03,
-      "assessed_value": null,
-      "just_value": 241903.0,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.5198,
-      "decisao": "PASSA",
-      "max_bid": 82574.64,
-      "profit": -222604.88,
-      "fema_zone": null,
-      "fema_risk": null
-    },
-    {
-      "id": 160389,
-      "condado": "VOLUSIA",
-      "estado": "FL",
-      "sale_date": "2027-02-03",
-      "parcel_id": "633745000900",
-      "address": "128 SPINNAKER CIR",
-      "city": "SOUTH DAYTONA",
-      "zip": "32119",
-      "min_bid": 385093.74,
-      "assessed_value": 358681.0,
-      "just_value": null,
-      "building_sqft": null,
-      "year_built": null,
-      "score": 0.0,
-      "roi": -0.307,
-      "decisao": "PASSA",
-      "max_bid": 154042.77,
-      "profit": -135075.2,
-      "fema_zone": null,
-      "fema_risk": null
     }
   ],
   "condados": [
@@ -12040,7 +12040,7 @@
       "horario_et": "10:00",
       "cadencia_texto": "A verificar no site do clerk",
       "total_sales": 4,
-      "total_lots": 337
+      "total_lots": 338
     },
     {
       "codigo": "OSCEOLA",
@@ -12072,7 +12072,7 @@
       "horario_et": "Verificar",
       "cadencia_texto": "A verificar no site do clerk",
       "total_sales": 9,
-      "total_lots": 281
+      "total_lots": 282
     },
     {
       "codigo": "POLK",
