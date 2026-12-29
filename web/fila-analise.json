@@ -1,27 +1,11 @@
 {
-  "gerado_em": "2026-12-28",
+  "gerado_em": "2026-12-29",
   "total_candidatos": 30,
-  "total_leiloes": 23,
+  "total_leiloes": 22,
   "ratio_minimo": 4.0,
   "top_per_auction": 10,
   "max_bid_pct_market": "<= 50% just_value (ratio >= 2.0)",
   "lotes": [
-    {
-      "parcel": "840201026240",
-      "county": "Volusia",
-      "state": "FL",
-      "address": "1309 SABAL PALM DR",
-      "city": "EDGEWATER",
-      "bid": 17106.56,
-      "just_value": 366331.0,
-      "ratio": 21.41,
-      "sale_date": "2026-12-28",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 20.34,
-      "status": "pending"
-    },
     {
       "parcel": "24-43-22-C3-05416.0190",
       "county": "Lee",
@@ -484,6 +468,22 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 12.03,
+      "status": "pending"
+    },
+    {
+      "parcel": "2830661",
+      "county": "Brevard",
+      "state": "FL",
+      "address": "1424 KRIN CT NE",
+      "city": "PALM BAY",
+      "bid": 24483.24,
+      "just_value": 231810.0,
+      "ratio": 9.47,
+      "sale_date": "2027-01-13",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 9.47,
       "status": "pending"
     }
   ]
