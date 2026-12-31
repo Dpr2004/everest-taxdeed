@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-30",
+  "gerado_em": "2026-12-31",
   "total_candidatos": 30,
-  "total_leiloes": 22,
+  "total_leiloes": 23,
   "ratio_minimo": 4.0,
   "top_per_auction": 10,
   "max_bid_pct_market": "<= 50% just_value (ratio >= 2.0)",
@@ -196,6 +196,38 @@
       "workers_score": 90.0,
       "workers_decision": "LANCE",
       "ranking_score": 5.31,
+      "status": "pending"
+    },
+    {
+      "parcel": "14-25-16-009B-00400-0220",
+      "county": "Pasco",
+      "state": "FL",
+      "address": "10325 FLAGSHIP",
+      "city": "PORT RICHEY, 34668",
+      "bid": 9206.31,
+      "just_value": 237343.0,
+      "ratio": 25.78,
+      "sale_date": "2027-01-07",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 27.07,
+      "status": "pending"
+    },
+    {
+      "parcel": "09-26-21-0100-00000-0590",
+      "county": "Pasco",
+      "state": "FL",
+      "address": "36198 JOSEPH BLAKE",
+      "city": "ZEPHYRHILLS, 33541",
+      "bid": 11913.79,
+      "just_value": 260240.0,
+      "ratio": 21.84,
+      "sale_date": "2027-01-07",
+      "flood_zone": "",
+      "workers_score": 90.0,
+      "workers_decision": "LANCE",
+      "ranking_score": 22.94,
       "status": "pending"
     },
     {
@@ -452,38 +484,6 @@
       "workers_score": 0.0,
       "workers_decision": "REVISAR",
       "ranking_score": 4.03,
-      "status": "pending"
-    },
-    {
-      "parcel": "3010728",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "1622 DITTMER CIR SE",
-      "city": "PALM BAY",
-      "bid": 20297.87,
-      "just_value": 244280.0,
-      "ratio": 12.03,
-      "sale_date": "2027-01-13",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 12.03,
-      "status": "pending"
-    },
-    {
-      "parcel": "2830661",
-      "county": "Brevard",
-      "state": "FL",
-      "address": "1424 KRIN CT NE",
-      "city": "PALM BAY",
-      "bid": 24483.24,
-      "just_value": 231810.0,
-      "ratio": 9.47,
-      "sale_date": "2027-01-13",
-      "flood_zone": "",
-      "workers_score": 90.0,
-      "workers_decision": "LANCE",
-      "ranking_score": 9.47,
       "status": "pending"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T21:02:44.319771+00:00",
+  "gerado_em": "2026-12-31T17:49:58.494760+00:00",
   "resumo": {
     "total_condados": 19,
     "condados_verdes": 14,
@@ -7,7 +7,7 @@
     "condados_vermelhos": 2,
     "condados_vazios": 0,
     "condados_sem_atividade": 3,
-    "total_lots_validos": 540,
+    "total_lots_validos": 530,
     "lots_com_verdict_lotes": 67,
     "problemas_criticos": 5,
     "saude_geral_pct": 87
@@ -50,8 +50,8 @@
       },
       "decisoes": {
         "LANCE": 16,
-        "REVISAR": 2,
-        "PASSA": 47,
+        "REVISAR": 1,
+        "PASSA": 52,
         "null": 1
       },
       "quality_score": 84,
@@ -145,20 +145,20 @@
       "nome": "Highlands County",
       "state": "FL",
       "url_sales": "https://highlands.realtaxdeed.com/",
-      "sales_futuras": 7,
-      "proxima_sale": "2026-12-30",
+      "sales_futuras": 6,
+      "proxima_sale": "2027-01-06",
       "ultima_sale": "2027-02-17",
-      "lots_validos": 65,
+      "lots_validos": 54,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 83.1,
+        "value_pct": 79.6,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "PASSA": 62,
+        "PASSA": 51,
         "REVISAR": 3
       },
-      "quality_score": 97,
+      "quality_score": 96,
       "status": "verde",
       "issues": []
     },
@@ -218,21 +218,21 @@
       "sales_futuras": 6,
       "proxima_sale": "2027-01-05",
       "ultima_sale": "2027-02-23",
-      "lots_validos": 89,
+      "lots_validos": 92,
       "cobertura": {
         "address_pct": 100.0,
-        "value_pct": 29.2,
+        "value_pct": 30.4,
         "sqft_pct": 100.0
       },
       "decisoes": {
         "LANCE": 22,
         "REVISAR": 12,
-        "PASSA": 55
+        "PASSA": 58
       },
       "quality_score": 89,
       "status": "verde",
       "issues": [
-        "assessed/just_value missing em 63/89 — Regrid/PA falhou"
+        "assessed/just_value missing em 64/92 — Regrid/PA falhou"
       ]
     },
     {
@@ -327,18 +327,18 @@
       "nome": "Pasco County",
       "state": "FL",
       "url_sales": "https://pasco.realforeclose.com/",
-      "sales_futuras": 9,
-      "proxima_sale": "2026-12-30",
+      "sales_futuras": 8,
+      "proxima_sale": "2027-01-07",
       "ultima_sale": "2027-03-17",
-      "lots_validos": 36,
+      "lots_validos": 34,
       "cobertura": {
         "address_pct": 100.0,
         "value_pct": 100.0,
         "sqft_pct": 100.0
       },
       "decisoes": {
-        "LANCE": 2,
-        "PASSA": 19
+        "LANCE": 4,
+        "PASSA": 21
       },
       "quality_score": 100,
       "status": "verde",
@@ -416,8 +416,8 @@
       "nome": "Volusia County",
       "state": "FL",
       "url_sales": "https://volusia.realforeclose.com/",
-      "sales_futuras": 7,
-      "proxima_sale": "2026-12-30",
+      "sales_futuras": 6,
+      "proxima_sale": "2027-01-05",
       "ultima_sale": "2027-02-08",
       "lots_validos": 26,
       "cobertura": {
@@ -440,15 +440,15 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-30 21:02:43",
+      "ran_at": "2026-12-31 17:49:57",
       "log": ""
     },
     {
       "worker": "scoring_engine",
       "status": "success",
-      "items": 539,
+      "items": 529,
       "errors": 0,
-      "ran_at": "2026-12-30 21:02:42",
+      "ran_at": "2026-12-31 17:49:56",
       "log": ""
     },
     {
@@ -456,15 +456,15 @@
       "status": "running",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-30 20:48:29",
+      "ran_at": "2026-12-31 17:35:44",
       "log": ""
     },
     {
       "worker": "pa_playwright_spa",
       "status": "success",
-      "items": 10,
+      "items": 5,
       "errors": 0,
-      "ran_at": "2026-12-30 20:25:31",
+      "ran_at": "2026-12-31 17:10:31",
       "log": ""
     },
     {
@@ -472,7 +472,7 @@
       "status": "degraded",
       "items": 0,
       "errors": 1,
-      "ran_at": "2026-12-30 20:25:30",
+      "ran_at": "2026-12-31 17:10:31",
       "log": "DEGRADED: 1 candidatos retornados pela query mas 0 processados (1 erros). Provavel: secret faltando, parser quebrado ou todos sites bloqueando. Investigar ANTES do proximo run."
     },
     {
@@ -480,23 +480,23 @@
       "status": "success",
       "items": 0,
       "errors": 0,
-      "ran_at": "2026-12-30 20:20:14",
+      "ran_at": "2026-12-31 17:05:17",
       "log": ""
     },
     {
       "worker": "lot_scraper_playwright",
       "status": "success",
-      "items": 499,
+      "items": 385,
       "errors": 0,
-      "ran_at": "2026-12-30 20:08:02",
+      "ran_at": "2026-12-31 16:53:04",
       "log": ""
     },
     {
       "worker": "calendar_scraper",
       "status": "success",
-      "items": 112,
+      "items": 57,
       "errors": 0,
-      "ran_at": "2026-12-30 20:06:45",
+      "ran_at": "2026-12-31 16:52:11",
       "log": ""
     },
     {
@@ -546,7 +546,7 @@
       "severidade": "MEDIA",
       "categoria": "condado",
       "condado": "LEE",
-      "msg": "LEE: assessed/just_value missing em 63/89 — Regrid/PA falhou"
+      "msg": "LEE: assessed/just_value missing em 64/92 — Regrid/PA falhou"
     },
     {
       "severidade": "MEDIA",
@@ -565,7 +565,7 @@
     "candidatos": 30,
     "ratio_minimo": 4.0,
     "top_per_auction": 10,
-    "gerado_em": "2026-12-30"
+    "gerado_em": "2026-12-31"
   },
   "analises_lotes": [
     {
